@@ -1,5 +1,13 @@
 # lunash
 
+> [!IMPORTANT]
+> **已停更，不再维护。**
+>
+> `lua` 拿来当 shell 终究还是太繁琐，而 `fish` 在同一个设计空间里几乎做到了「既要又要还要」
+> —— 关键控制流语法甚至高度相似。继续投入的收益不成立，故此结项。
+>
+> 结项说明：[luna shell 之死](https://blog.monblog.top/posts/lunash-end/)
+
 `bash-like`的shell，但是使用lua语法和函数代理式的二进制调用
 
 *只是玩具，请不要在生产环境使用*  
